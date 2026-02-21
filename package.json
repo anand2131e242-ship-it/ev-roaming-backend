@@ -1,0 +1,23 @@
+{
+  "name": "ev-roaming-platform",
+  "version": "1.0.0",
+  "description": "OCPI-based EV Roaming Platform Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "EV",
+    "OCPI",
+    "roaming",
+    "charging",
+    "platform"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "type": "commonjs"
+}
